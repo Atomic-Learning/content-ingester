@@ -21,7 +21,7 @@ packaging==26.4
 pillow==13.0.0
 pycparser==3.12
 pydot==4.0.1
-pygithub==2.10.0
+pygithub==2.11.0
 pyjwt==2.15.1
 pymupdf==2.2
 pynacl==1.6.2
