@@ -9,7 +9,7 @@ deprecated==3.0.1
 fonttools==4.68.0
 gitdb==4.0.12
 gitpython==3.2.1
-idna==3.20
+idna==3.21
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 kiwisolver==1.5.1
