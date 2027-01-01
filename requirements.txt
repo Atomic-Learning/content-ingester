@@ -16,7 +16,7 @@ kiwisolver==1.5.1
 lxml==6.2.1
 matplotlib==3.11.2
 networkx==3.7
-numpy==2.5.5
+numpy==2.6.0
 packaging==26.4
 pillow==13.0.0
 pycparser==3.12
